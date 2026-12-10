@@ -1,0 +1,27 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "data",
+      "bom-ref": "repository:sodejm/Reversing-Notes",
+      "name": "Reversing Notes repository",
+      "description": "Reverse engineering notes with no software runtime.",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sodejm/Reversing-Notes"
+        }
+      ]
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "repository:sodejm/Reversing-Notes",
+      "dependsOn": []
+    }
+  ]
+}
